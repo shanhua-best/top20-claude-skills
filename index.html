@@ -81,7 +81,7 @@
 </head>
 <body>
 <header>
-  <div class="badge"><span class="dot"></span> 数据更新于 <span id="update-date">2026-12-21</span></div>
+  <div class="badge"><span class="dot"></span> 数据更新于 <span id="update-date">2026-12-22</span></div>
   <h1><span class="emoji">🔥</span> Claude Code 最受欢迎 Top 20 Skills</h1>
   <p class="subtitle">综合 GitHub Stars · Marketplace 安装量 · 社区共识 · 每日 09:00 CST 自动更新</p>
 </header>
@@ -126,7 +126,7 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 640K</div>
+        <div class="meta-installs">🛒 643K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
@@ -150,7 +150,7 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 561K</div>
+        <div class="meta-installs">🛒 564K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
@@ -181,7 +181,7 @@
     <div class="card " data-category="workflow">
       <div class="rank rn">4</div>
       <div class="card-body">
-        <div class="card-name">claude-api <span class="author">by Community</span></div>
+        <div class="card-name">claude-md-improver <span class="author">by Community</span></div>
         <p class="desc"></p>
         <div class="tags">
           <span class="tag ">其他</span>
@@ -198,14 +198,14 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 135K</div>
+        <div class="meta-installs">🛒 18K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
     <div class="card " data-category="workflow">
       <div class="rank rn">5</div>
       <div class="card-body">
-        <div class="card-name">claude-tool-use-patterns <span class="author">by Community</span></div>
+        <div class="card-name">claude-automation-recommender <span class="author">by Community</span></div>
         <p class="desc"></p>
         <div class="tags">
           <span class="tag ">其他</span>
@@ -222,14 +222,14 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 115K</div>
+        <div class="meta-installs">🛒 14K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
     <div class="card " data-category="workflow">
       <div class="rank rn">6</div>
       <div class="card-body">
-        <div class="card-name">claude-structured-outputs <span class="author">by Community</span></div>
+        <div class="card-name">claude-opus-4-5-migration <span class="author">by Community</span></div>
         <p class="desc"></p>
         <div class="tags">
           <span class="tag ">其他</span>
@@ -246,12 +246,60 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 115K</div>
+        <div class="meta-installs">🛒 11K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
-    <div class="card " data-category="workflow">
+    <div class="card " data-category="memory">
       <div class="rank rn">7</div>
+      <div class="card-body">
+        <div class="card-name">claude <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">持久记忆</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          <h4>🧠 工作原理</h4><p>每次对话的关键决策、用户偏好、项目约定自动写入 SQLite，下次会话通过向量检索注入上下文。</p>
+          <h4 style="margin-top:12px">✅ 优点</h4><ul><li>解决跨会话上下文丢失</li><li>本地存储，隐私友好</li><li>向量检索精准召回相关记忆</li></ul>
+          <h4 style="margin-top:12px">⚠️ 局限</h4><ul><li>会记下错误的临时假设（记忆噪声）</li><li>需要定期清理过期记忆</li></ul>
+          <h4 style="margin-top:12px">📦 安装</h4><code>git clone https://github.com/thedotmack/claude-mem ~/.claude/skills/claude-mem</code>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 13K</div>
+        <div class="meta-cat">持久记忆</div>
+      </div>
+    </div>
+    <div class="card " data-category="quality">
+      <div class="rank rn">8</div>
+      <div class="card-body">
+        <div class="card-name">claude-code-review <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">代码审查</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          <h4>🧠 工作原理</h4><p>运行 /code-review 时触发，5 个独立 Agent 各从不同维度审查同一份 diff，最终汇总去重，附带信心评分。</p>
+          <h4 style="margin-top:12px">✅ 优点</h4><ul><li>5 维度并行审查，覆盖面广</li><li>每个发现带具体的失败场景</li><li>支持 --fix 自动修复</li></ul>
+          <h4 style="margin-top:12px">⚠️ 局限</h4><ul><li>复杂审查可能消耗较多 Token</li><li>需要合理的 effort 级别设置</li></ul>
+          <h4 style="margin-top:12px">📦 安装</h4><code>内置命令 /code-review（社区强化版：npx skills add composio/awesome-claude-skills --skill code-review -g -y）</code>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 13K</div>
+        <div class="meta-cat">代码审查</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">9</div>
       <div class="card-body">
         <div class="card-name">claude-code <span class="author">by Community</span></div>
         <p class="desc"></p>
@@ -270,12 +318,60 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 115K</div>
+        <div class="meta-installs">🛒 12K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
     <div class="card " data-category="workflow">
-      <div class="rank rn">8</div>
+      <div class="rank rn">10</div>
+      <div class="card-body">
+        <div class="card-name">claude-code-performance <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">其他</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          
+          
+          
+          
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 12K</div>
+        <div class="meta-cat">其他</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">11</div>
+      <div class="card-body">
+        <div class="card-name">claude-api <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">其他</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          
+          
+          
+          
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 12K</div>
+        <div class="meta-cat">其他</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">12</div>
       <div class="card-body">
         <div class="card-name">claude-agent-sdk <span class="author">by Community</span></div>
         <p class="desc"></p>
@@ -294,84 +390,12 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 115K</div>
+        <div class="meta-installs">🛒 12K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
     <div class="card " data-category="workflow">
-      <div class="rank rn">9</div>
-      <div class="card-body">
-        <div class="card-name">claude-handoff <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 115K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">10</div>
-      <div class="card-body">
-        <div class="card-name">claude-prompt-caching <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">11</div>
-      <div class="card-body">
-        <div class="card-name">claude-extended-thinking <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">12</div>
+      <div class="rank rn">13</div>
       <div class="card-body">
         <div class="card-name">claude-vision-multimodal <span class="author">by Community</span></div>
         <p class="desc"></p>
@@ -390,12 +414,132 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
+        <div class="meta-installs">🛒 12K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
     <div class="card " data-category="workflow">
-      <div class="rank rn">13</div>
+      <div class="rank rn">14</div>
+      <div class="card-body">
+        <div class="card-name">claude-tool-use-patterns <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">其他</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          
+          
+          
+          
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 12K</div>
+        <div class="meta-cat">其他</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">15</div>
+      <div class="card-body">
+        <div class="card-name">claude-structured-outputs <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">其他</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          
+          
+          
+          
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 12K</div>
+        <div class="meta-cat">其他</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">16</div>
+      <div class="card-body">
+        <div class="card-name">claude-prompt-caching <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">其他</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          
+          
+          
+          
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 12K</div>
+        <div class="meta-cat">其他</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">17</div>
+      <div class="card-body">
+        <div class="card-name">claude-handoff <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">其他</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          
+          
+          
+          
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 12K</div>
+        <div class="meta-cat">其他</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">18</div>
+      <div class="card-body">
+        <div class="card-name">claude-extended-thinking <span class="author">by Community</span></div>
+        <p class="desc"></p>
+        <div class="tags">
+          <span class="tag ">其他</span>
+          
+          
+        </div>
+        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
+        <div class="detail">
+          
+          
+          
+          
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="meta-stars ">—</div>
+        <div class="meta-installs">🛒 12K</div>
+        <div class="meta-cat">其他</div>
+      </div>
+    </div>
+    <div class="card " data-category="workflow">
+      <div class="rank rn">19</div>
       <div class="card-body">
         <div class="card-name">claude-computer-use <span class="author">by Community</span></div>
         <p class="desc"></p>
@@ -414,60 +558,12 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
+        <div class="meta-installs">🛒 12K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
     <div class="card " data-category="workflow">
-      <div class="rank rn">14</div>
-      <div class="card-body">
-        <div class="card-name">claude-pdf-extraction <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">15</div>
-      <div class="card-body">
-        <div class="card-name">claude-batch-api <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">16</div>
+      <div class="rank rn">20</div>
       <div class="card-body">
         <div class="card-name">claude-streaming-sse <span class="author">by Community</span></div>
         <p class="desc"></p>
@@ -486,103 +582,7 @@
       </div>
       <div class="card-meta">
         <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">17</div>
-      <div class="card-body">
-        <div class="card-name">claude-multi-agent-orchestration <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">18</div>
-      <div class="card-body">
-        <div class="card-name">claude-md-best-practices <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">19</div>
-      <div class="card-body">
-        <div class="card-name">claude-code-subagents <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
-        <div class="meta-cat">其他</div>
-      </div>
-    </div>
-    <div class="card " data-category="workflow">
-      <div class="rank rn">20</div>
-      <div class="card-body">
-        <div class="card-name">claude-code-slash-commands <span class="author">by Community</span></div>
-        <p class="desc"></p>
-        <div class="tags">
-          <span class="tag ">其他</span>
-          
-          
-        </div>
-        <button class="detail-toggle" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'收起详情 ▲':'展开详情 ▼'">展开详情 ▼</button>
-        <div class="detail">
-          
-          
-          
-          
-        </div>
-      </div>
-      <div class="card-meta">
-        <div class="meta-stars ">—</div>
-        <div class="meta-installs">🛒 113K</div>
+        <div class="meta-installs">🛒 12K</div>
         <div class="meta-cat">其他</div>
       </div>
     </div>
